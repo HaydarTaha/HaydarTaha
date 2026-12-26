@@ -1,10 +1,10 @@
-# Haydar Taha Tunç
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Haydar Taha Tunç, iOS developer in İstanbul. A Dynamic Island opens over the Bosphorus while a ferry crosses between Beşiktaş and Kadıköy.">
+</picture>
 
-iOS Developer based in İstanbul. I build native apps in Swift, and work with TypeScript and Python on the backend and tooling side.
+I build native iOS apps in Swift. For backends and tooling I use TypeScript and Python.
 
-- **Main stack:** Swift, iOS
-- **Also use:** TypeScript, JavaScript, Python
-- **Education:** Marmara University
-- **Open to:** collaborating on open-source iOS and full-stack projects
+Marmara University graduate, open to collaborating on open-source iOS and full-stack projects.
 
-[LinkedIn](https://www.linkedin.com/in/haydartahatunc/) · [Email](mailto:tahatunc163@gmail.com)
+<a href="https://www.linkedin.com/in/haydartahatunc/"><img src="assets/linkedin.svg" width="48" height="48" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:tahatunc163@gmail.com"><img src="assets/email.svg" width="48" height="48" alt="Email"></a>
