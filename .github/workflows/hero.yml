@@ -1,0 +1,30 @@
+name: Update hero
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # once a day, 06:17 in İstanbul
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: hero
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the scene
+        run: python3 scripts/build_hero.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit if it changed
+        run: |
+          git add assets/hero-light.svg assets/hero-dark.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update hero"
+          git push
